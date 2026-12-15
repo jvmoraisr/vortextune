@@ -1,0 +1,42 @@
+:root {
+  /* Official VORTEX TUNE — Esports Tactical Palette */
+  --bg-carbon: #0A0B0E;
+  --bg-elevated: #0F1117;
+  --surface-hud: #14161D;
+  --surface-hud-hover: #191C26;
+  --border-tac: #262A36;
+  --border-strong: #353B4D;
+
+  --accent-tactical: #FF3B1D;
+  --accent-tactical-glow: rgba(255, 59, 29, 0.32);
+  --accent-tactical-soft: rgba(255, 59, 29, 0.12);
+
+  --accent-volt: #D9FF00;
+  --accent-volt-soft: rgba(217, 255, 0, 0.12);
+
+  --gain-green: #00E676;
+  --gain-green-glow: rgba(0, 230, 118, 0.28);
+  --gain-green-soft: rgba(0, 230, 118, 0.11);
+
+  --loss-red: #FF2A4B;
+  --loss-red-glow: rgba(255, 42, 75, 0.28);
+  --loss-red-soft: rgba(255, 42, 75, 0.12);
+
+  --text-white: #F5F7FA;
+  --text-secondary: #C5CBD9;
+  --text-muted: #8B92A5;
+
+  /* Typography */
+  --font-display: 'Barlow Condensed', Impact, 'Arial Narrow', sans-serif;
+  --font-mono: 'JetBrains Mono', Consolas, monospace;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Geometry */
+  --chamfer-sm: polygon(0 0, calc(100% - 10px) 0, 100% 10px, 100% 100%, 10px 100%, 0 calc(100% - 10px));
+  --chamfer-md: polygon(0 0, calc(100% - 18px) 0, 100% 18px, 100% 100%, 18px 100%, 0 calc(100% - 18px));
+  --chamfer-lg: polygon(0 0, calc(100% - 26px) 0, 100% 26px, 100% 100%, 26px 100%, 0 calc(100% - 26px));
+
+  /* Layout */
+  --container-max: 1220px;
+  --nav-height: 76px;
+}

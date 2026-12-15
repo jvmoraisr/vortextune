@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 160" width="640" height="160" fill="none">
+  <!-- Background transparent (for overlays, headers, watermarks) -->
+  <!-- Geometric Tactical Vortex Emblem -->
+  <g transform="translate(20, 20)">
+    <!-- Outer chamfered hex/octa frame -->
+    <polygon points="24,0 96,0 120,24 120,96 96,120 24,120 0,96 0,24" fill="#14161D" stroke="#262A36" stroke-width="2"/>
+    <!-- Tactical corner ticks -->
+    <path d="M8 22 L8 8 L22 8" stroke="#FF3B1D" stroke-width="3" stroke-linecap="square"/>
+    <path d="M98 112 L112 112 L112 98" stroke="#FF3B1D" stroke-width="3" stroke-linecap="square"/>
+    <!-- Vortex blades forming dynamic V-turbine -->
+    <path d="M26 30 L56 30 L42 64 L62 94 L40 94 L20 62 Z" fill="#F5F7FA"/>
+    <path d="M62 26 L98 26 L78 66 L54 66 Z" fill="#FF3B1D"/>
+    <path d="M66 70 L94 70 L76 96 L56 96 Z" fill="#FF3B1D" opacity="0.85"/>
+    <!-- Tactical core dot -->
+    <rect x="57" y="57" width="6" height="6" fill="#FF3B1D"/>
+  </g>
+
+  <!-- Wordmark: VORTEX TUNE -->
+  <text x="164" y="84" fill="#F5F7FA" font-family="'Barlow Condensed', 'Arial Narrow', Impact, sans-serif" font-weight="900" font-size="62" letter-spacing="2">VORTEX</text>
+  <text x="382" y="84" fill="#FF3B1D" font-family="'Barlow Condensed', 'Arial Narrow', Impact, sans-serif" font-weight="900" font-size="62" letter-spacing="2">TUNE</text>
+
+  <!-- Sub-label technical HUD -->
+  <rect x="166" y="102" width="10" height="10" fill="#00E676"/>
+  <text x="184" y="111" fill="#8B92A5" font-family="'JetBrains Mono', Consolas, monospace" font-weight="700" font-size="14" letter-spacing="3">FPS ENGINEERING // LOW LATENCY LAB</text>
+</svg>
