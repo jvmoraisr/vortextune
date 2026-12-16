@@ -60,7 +60,6 @@ export const BRAND_CONFIG = {
   socials: {
     instagram: 'https://www.instagram.com/vortextune.gg/',
     tiktok: 'https://www.tiktok.com/@vortextune.gg',
-    discord: '#diagnostico',
   },
   instagramBio: [
     '🎓 Cientista da Computação',

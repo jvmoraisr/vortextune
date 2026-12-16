@@ -1,4 +1,4 @@
-import { Instagram, MessageCircle, Video, Users, ArrowUpRight } from 'lucide-react';
+import { Instagram, MessageCircle, Video, Terminal, ArrowUpRight } from 'lucide-react';
 import { BRAND_CONFIG } from '../config/brand';
 
 interface SocialSectionProps {
@@ -159,20 +159,20 @@ export function SocialSection({ onOpenDiagnosis }: SocialSectionProps) {
             <article className="hud-panel channel-card">
               <div className="channel-left">
                 <div className="channel-icon">
-                  <Users size={20} />
+                  <Terminal size={20} />
                 </div>
                 <div>
-                  <h4>DISCORD &amp; FASE BETA VORTEX ENGINE</h4>
+                  <h4>FASE BETA // VORTEX ENGINE</h4>
                   <p>
-                    Comunidade para jogadores competitivos acompanharem os testes da Fase Beta do
-                    Vortex Engine, trocar presets e tirar dúvidas técnicas.
+                    Entre na lista prioritária para testar o nosso software próprio em 1 clique com
+                    valor de lançamento e acompanhamento direto no WhatsApp.
                   </p>
                 </div>
               </div>
               <button
                 type="button"
                 className="btn btn-secondary btn-sm"
-                onClick={() => onOpenDiagnosis('Lista Beta — Vortex Engine & Discord')}
+                onClick={() => onOpenDiagnosis('Vortex Engine (Software Guiado — R$ 59)')}
               >
                 ENTRAR NA LISTA
               </button>
